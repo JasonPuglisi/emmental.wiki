@@ -22,8 +22,6 @@ Overall, we are following the Agile methodology as closely as possible. We have 
 First, we are developing comprehensive unit tests for each addition or modification to the codebase. Travis CI will ensure that all of these tests are passing before new changes are merged into the master branch. he GitHub repository is set up so that changes cannot be pushed directly to master, and must be submitted as pull requests instead. Pull requests must be reviewed and approved by at least one contributor besides the author before they can be merged. Finally, only a contributor can merge a change. These controls ensure that malicious or breaking code is not introduced into the repository, and trusted contributors have the final say for any change that goes through (assuming all tests pass).
  At times, contributors may perform manual testing on the application to ensure that unit tests are reporting results correctly and nothing is overlooked. Some unit tests will check core functionality while others will check for input sanitization. The more testing and peer review we have in our codebase, the better we can verify the security of our application at each sprint, milestone, and after each issue.
 
--- 
-
 ## What Web Application security mechanisms are involved in your topology? What security mechanisms would ideally be involved?
 
 ## What testing framework did you choose and why?
