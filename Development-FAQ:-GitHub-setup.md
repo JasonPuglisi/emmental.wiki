@@ -10,7 +10,7 @@ We are breaking up the project into seven sections: application setup and hostin
 
 Our epic is broken down into sprints. Each sprint consists of a set of issues that the team is working to solve. Project issues will range from core functionality requirements to specific vulnerabilities to be added into the web application. Depending on the complexity of a task, it may be that a sprint contains one or more issues per team member. The amount of tasks assigned during a sprint will be based on the time and work complexity of the overall sprint as well as the requirements of the individual tasks. We hope to equalize the workload between all of the sprints as much as possible.
 
-# 4. How long did you assign each sprint to be?
+## 4. How long did you assign each sprint to be?
 
 Each sprint will range from one to two weeks depending on the amount of work required for the sprint. Most sprints we believe will take about a week to complete, but there are a few that we anticipate will need two weeks. For example, some of the testing and vulnerabilities needed in the application may take two weeks to develop and test.
 
@@ -19,9 +19,7 @@ Each sprint will range from one to two weeks depending on the amount of work req
 Overall, we are following the Agile methodology as closely as possible. We have set times for sprints, meetings at the conclusion of each sprint, and we have a test driven development cycle. One exception to the Agile methodology that our group meetings are less frequent. We plan to have our meetings at the beginning and end of each sprint instead of daily stand ups. We are doing this so we can plan out the work for each sprint and at the end review and plan for the following sprint.
 
 ## 6. How do you ensure that after each issue/milestone that security has been verified? How would you identify such issues in an ideal environment?
+
 First, we are developing comprehensive unit tests for each addition or modification to the codebase. Travis CI will ensure that all of these tests are passing before new changes are merged into the master branch. he GitHub repository is set up so that changes cannot be pushed directly to master, and must be submitted as pull requests instead. Pull requests must be reviewed and approved by at least one contributor besides the author before they can be merged. Finally, only a contributor can merge a change. These controls ensure that malicious or breaking code is not introduced into the repository, and trusted contributors have the final say for any change that goes through (assuming all tests pass).
- At times, contributors may perform manual testing on the application to ensure that unit tests are reporting results correctly and nothing is overlooked. Some unit tests will check core functionality while others will check for input sanitization. The more testing and peer review we have in our codebase, the better we can verify the security of our application at each sprint, milestone, and after each issue.
 
-## 7. What Web Application security mechanisms are involved in your topology? What security mechanisms would ideally be involved?
-
-## 8. What testing framework did you choose and why?
+At times, contributors may perform manual testing on the application to ensure that unit tests are reporting results correctly and nothing is overlooked. Some unit tests will check core functionality while others will check for input sanitization. The more testing and peer review we have in our codebase, the better we can verify the security of our application at each sprint, milestone, and after each issue.
