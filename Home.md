@@ -4,4 +4,5 @@ See the [[development guide|Development guide]] for information on contributing.
 
 ## FAQ Pages
 
-* [[GitHub setup| Development FAQ: GitHub setup]]
+* [[GitHub setup|Development FAQ: GitHub setup]]
+* [[Initial design and tests|Development FAQ: Initial design and tests]]
