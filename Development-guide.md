@@ -34,17 +34,17 @@ You should have a local virtual machine to run tests in before pushing to GitHub
 ## Initial virtual machine setup
 
 1. Follow the [official Ubuntu Server installation guide](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-server#0)
-1. Install required dependencies: `sudo apt update && sudo apt install docker-ce docker-compose python3  python3-pip python3-pytest`
+1. Install required dependencies: `sudo apt update && sudo apt install docker-ce docker-compose python3 python3-pip && pip3 install pytest`
 1. Change the virtual machine network mode to bridged if desired (this will make it easier to SSH and copy files from your host operating system)
 1. Shut down the virtual machine and take a snapshot for easily restoring to a clean state in the future
 
 ## Running local tests
 
-1. Copy git repository to virtual machine if not already present. On linux, you can run the following command from the project directory: `rsync -avh . <user>@<ip_address>:<directory> --delete` (this will add and remove files on the virtual machine to exactly match your host machine's project directory).
+1. Copy git repository to virtual machine if not already present. On linux, you can run the following command from the project directory: `rsync -avh --delete . <user>@<ip_address>:<directory>` (this will add and remove files on the virtual machine to exactly match your host machine's project directory).
 1. On the virtual machine, enter the directory you copied the files to: `cd <directory>`
 1. Start the project with Docker Compose: `docker-compose up -d` (this will run a daemon, if you want to see logs/errors, use `docker-compose up`)
 1. Install the pytest testing dependencies: `pip3 install -r tests/requirements.txt`
-1. Run the pytest tests: `pytest-3` (you should see all green text if they all passed)
+1. Run the pytest tests: `pytest` (you should see all green text if they all passed)
 1. Stop the project with Docker Compose `docker-compose down` (if you're not running as a daemon, use CTRL+C to stop Docker Compose)
 
 At the end of your development session, or any time you're experiencing unexpected behavior, you may wish to restore to a clean snapshot of your virtual machine.
