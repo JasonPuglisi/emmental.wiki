@@ -7,3 +7,4 @@ See the [[development guide|Development guide]] for information on contributing.
 * [[GitHub setup|Development FAQ: GitHub setup]]
 * [[Initial design and tests|Development FAQ: Initial design and tests]]
 * [[Authentication|Development FAQ: Authentication]]
+* [[Video platform|Development FAQ: Video platform]]
