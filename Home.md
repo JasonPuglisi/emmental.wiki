@@ -8,3 +8,7 @@ See the [[development guide|Development guide]] for information on contributing.
 * [[Initial design and tests|Development FAQ: Initial design and tests]]
 * [[Authentication|Development FAQ: Authentication]]
 * [[Video platform|Development FAQ: Video platform]]
+
+### Vulnerabilities
+
+* [[Command injection|Development FAQ: Command injection]]
