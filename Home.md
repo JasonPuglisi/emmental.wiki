@@ -12,3 +12,4 @@ See the [[development guide|Development guide]] for information on contributing.
 ### Vulnerabilities
 
 * [[Command injection|Development FAQ: Command injection]]
+* [[SQL Injection|Development FAQ: SQL Injection]]
