@@ -13,3 +13,4 @@ See the [[development guide|Development guide]] for information on contributing.
 
 * [[Command injection|Development FAQ: Command injection]]
 * [[SQL injection|Development FAQ: SQL injection]]
+* [[Server side request forgery (SSRF)|Development FAQ: Server side request forgery (SSRF)]]
